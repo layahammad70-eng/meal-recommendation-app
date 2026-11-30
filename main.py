@@ -93,7 +93,7 @@ if st.button("🔍 Find Recipes"):
             response = requests.post(
                 f"{API_URL}/recommend",
                 json={"ingredients": ingredients},
-                timeout=10
+                timeout=90
             )
 
             response.raise_for_status()
