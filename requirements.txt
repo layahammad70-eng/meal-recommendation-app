@@ -51,3 +51,4 @@ watchdog==6.0.0
 websockets==17.4
 
 psycopg2-binary==2.9.11
+psycopg[binary]
